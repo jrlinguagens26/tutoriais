@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página Principal</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #e9ecef;
+    margin: 0;
+    padding: 20px 0;
+  }
+
+  /* Contêiner fixo central */
+  .main-content {
+    background-color: #fdfdfd;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+
+  h1 {
+    margin-bottom: 10px;
+    color: #222;
+  }
+
+  /* 🔹 Barra de links logo abaixo do título */
+  .top-links {
+    margin-bottom: 30px;
+  }
+
+  .top-links a {
+    text-decoration: none;
+    color: #0078D7;
+    font-weight: bold;
+    margin: 0 15px;
+    font-size: 16px;
+    transition: color 0.2s, text-shadow 0.2s;
+  }
+
+  .top-links a:hover {
+    color: #005bb5;
+    text-shadow: 0 0 5px rgba(0,120,215,0.3);
+  }
+
+  /* Grade principal (duas por linha) */
+  .container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    justify-items: center;
+    margin-bottom: 40px;
+  }
+
+  .item {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 10px;
+    transition: transform 0.2s;
+    width: 450px;
+  }
+
+  .item:hover {
+    transform: scale(1.03);
+  }
+
+  .item img {
+    width: 400px; 
+    height: 200px; 
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .item p {
+    margin-top: 8px;
+    font-size: 15px;
+    color: #333;
+    text-align: center;
+  }
+
+  .tutorial {
+    width: 100%;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin: 20px auto 30px;
+    padding: 15px;
+    max-width: 600px;
+  }
+
+  .tutorial a {
+    text-decoration: none;
+    color: #0078D7;
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  /* Grade dos tutoriais – 5 por linha */
+  .tutorial-links {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    justify-items: center;
+    margin-bottom: 40px;
+  }
+
+  .tutorial-links a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 10px;
+    width: 120px;
+    padding: 10px;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s, background-color 0.2s;
+  }
+
+  .tutorial-links a:hover {
+    transform: scale(1.05);
+    background-color: #e6f2ff;
+  }
+
+  .tutorial-links img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 5px;
+  }
+
+  .tutorial-links span {
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  .mini-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .mini-icons img {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    transition: transform 0.2s;
+  }
+
+  .mini-icons img:hover {
+    transform: scale(1.1);
+  }
+
+  footer {
+    text-align: center;
+    color: #555;
+    font-size: 14px;
+    margin-top: 40px;
+    padding: 10px 0;
+  }
+
+  @media (max-width: 800px) {
+    .container {
+      grid-template-columns: 1fr;
+    }
+    .tutorial-links {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .item {
+      width: 100%;
+    }
+    .item img {
+      width: 100%;
+      height: auto;
+    }
+    .top-links a {
+      display: block;
+      margin: 8px 0;
+    }
+  }
+    .motivacional {
+    background-color: #f7faff;
+    border-left: 6px solid #0078D7;
+    padding: 20px;
+    margin: 40px auto;
+    border-radius: 10px;
+    max-width: 800px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+
+  .motivacional h2 {
+    color: #0078D7;
+    margin-bottom: 10px;
+  }
+
+  .motivacional p {
+    color: #333;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+</style>
+</head>
+<body>
+<div class="main-content">
+  <h1>Intranet da Informática</h1>
+
+  <!-- 🔹 Barra de links abaixo do título -->
+  <div class="top-links">
+    <a href="biblioteca.html">Biblioteca</a>
+    <a href="horarios.html">Horários</a>
+    <a href="calendario.html">Calendário</a>
+    <a href="email.html">E-mail Institucional</a>
+    <a href="downloads.html">Downloads</a>    
+    <a href="manutencao.html">Manutenção</a>
+  </div>
+
+  <!-- Bloco com duas linhas (2 por linha) -->
+  <div class="container">
+    <div class="item">
+      <a href="intranet.html">
+        <img src="img/intranet.png" alt="Intranet">
+      </a>
+      <p>Acesse a Intranet para outras informações internas.</p>
+    </div>
+
+    <div class="item">
+      <a href="desenvolvedores.html">
+        <img src="img/desenv.png" alt="Desenvolvedores">
+      </a>
+      <p>Páginas desenvolvidas pelos alunos dos cursos de Informática e Desenvolvimento de Sistemas.</p>
+    </div>
+
+    <div class="item">
+      <a href="turmas/index.html">
+        <img src="img/historia.jpg" alt="História do Curso">      </a>
+      <p>Conheça a história do curso Técnico em Processamento de Dados.</p>
+    </div>
+
+    <div class="item">
+      <a href="museu.html">
+        <img src="img/museu.png" alt="Museu da Informática">
+      </a>
+      <p>Explore o acervo e a história da tecnologia no Museu da Informática.</p>
+    </div>
+  </div>
+
+  <!-- Link geral dos tutoriais -->
+  <div class="tutorial">
+    <a href="tutoriais.html">Tutoriais para Aulas de Informática</a>
+  </div>
+
+  <!-- Tutoriais (5 por linha) -->
+  <div class="tutorial-links">
+    <a href="tutorial-logica.html"><img src="img/logica.png" alt="Lógica"><span>Lógica</span></a>
+    <a href="tutorial-html.html"><img src="img/html.png" alt="HTML"><span>HTML</span></a>
+    <a href="tutorial-css.html"><img src="img/css.png" alt="CSS"><span>CSS</span></a>
+    <a href="tutorial-js.html"><img src="img/js.png" alt="JavaScript"><span>JavaScript</span></a>
+    <a href="tutorial-dreamweaver.html"><img src="img/dream.png" alt="Dreamweaver"><span>Dreamweaver</span></a>
+    
+    <a href="tutorial-mysql.html"><img src="img/mysql.png" alt="MySQL"><span>MySQL</span></a>
+    <a href="tutorial-python.html"><img src="img/python.png" alt="Python"><span>Python</span></a>
+    <a href="tutorial-php.html"><img src="img/php.png" alt="PHP"><span>PHP</span></a>    
+    <a href="tutorial-msoffice.html"><img src="img/office.png" alt="MS Office"><span>MS Office</span></a>
+    <a href="tutorial-tcc.html"><img src="img/tcc.png" alt="TCC"><span>TCC</span></a>  </div>
+
+  <div class="motivacional">
+    <h2>Crie, Inove e Transforme!</h2>
+    <p>
+      O desenvolvimento web é uma das portas mais incríveis para o futuro.  
+      Com cada linha de código, você constrói algo que pode alcançar o mundo inteiro.  
+      Aprender HTML, CSS, JavaScript e outras linguagens é o primeiro passo para criar soluções, ideias e oportunidades.  
+      Aqui, cada projeto é um novo horizonte — e o limite é a sua imaginação.  
+      Continue explorando, aprendendo e construindo o seu próprio caminho digital!
+    </p>
+  </div>
+
+  <!-- Ícones pequenos -->
+  <div class="mini-icons">
+    <a href="#"><img src="img/etec.png" alt="Ícone 1"></a>
+    <a href="#"><img src="img/sigurh.png" alt="Ícone 2"></a>
+    <a href="#"><img src="img/websai.png" alt="Ícone 3"></a>
+    <a href="#"><img src="img/nsa.png" alt="Ícone 4"></a>
+    <a href="#"><img src="img/enem.png" alt="Ícone 5"></a>
+    <a href="#"><img src="img/cps.png" alt="Ícone 6"></a>
+  </div>
+
+  <footer>
+    © 2025 Intranet da Informática – Etec Dr. Francisco Nogueira de Lima - Casa Branca
+  </footer>
+</div>
+
+<!-- 🎵 Música de fundo -->
+<audio id="musica" loop>
+  <source src="som/musica1.mp3" type="audio/wav">
+  Seu navegador não suporta o elemento de áudio.
+</audio>
+
+<!-- 🔘 Botão de controle de música -->
+<button id="botaoMusica">On</button>
+
+<script>
+const musica = document.getElementById("musica");
+const botao = document.getElementById("botaoMusica");
+
+botao.addEventListener("click", () => {
+  if (musica.paused) {
+    musica.play().then(() => {
+      botao.textContent = "Off";
+    }).catch(err => console.log("Erro ao reproduzir:", err));
+  } else {
+    musica.pause();
+    botao.textContent = "On";
+  }
+});
+</script>
+
+<style>
+#botaoMusica {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #999999;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  transition: background-color 0.2s, transform 0.2s;
+  z-index: 1000;
+}
+
+#botaoMusica:hover {
+  background-color: #666666;
+  transform: scale(1.05);
+}
+</style>
+
+</body>
+</html>

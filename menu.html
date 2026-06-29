@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Intranet da Escola</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f4f4f4;
+    }
+
+    .container {
+        width: 90%;
+        margin: auto;
+        text-align: center;
+        padding: 20px;
+    }
+
+    header {
+        margin-bottom: 30px;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 32px;
+        color: #333;
+    }
+
+    header h2 {
+        margin: 5px 0 0 0;
+        font-size: 18px;
+        font-weight: normal;
+        color: #666;
+    }
+
+.colunas {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:
+        "a b c"
+        "a d e";
+    gap: 20px;
+}
+
+.coluna {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Definição das áreas */
+.a { grid-area: a; }
+.b { grid-area: b; }
+.c { grid-area: c; }
+.d { grid-area: d; }
+.e { grid-area: e; }
+
+/* Responsivo */
+@media (max-width: 900px) {
+    .colunas {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "a a"
+            "b c"
+            "d e";
+    }
+}
+
+@media (max-width: 600px) {
+    .colunas {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "a"
+            "b"
+            "c"
+            "d"
+            "e";
+    }
+}
+
+    .coluna h3 {
+        border-bottom: 2px solid #007BFF;
+        padding-bottom: 5px;
+        color: #007BFF;
+    }
+
+    .coluna ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .coluna ul li {
+        margin: 10px 0;
+    }
+
+    .coluna ul li a {
+        text-decoration: none;
+        color: #333;
+        font-weight: bold;
+    }
+
+    .coluna ul li a:hover {
+        color: #007BFF;
+    }
+
+    footer {
+        margin-top: 40px;
+        font-size: 14px;
+        color: #555;
+    }
+
+    footer a {
+        display: block;
+        margin-top: 10px;
+        text-decoration: none;
+        color: #007BFF;
+    }
+
+    footer a:hover {
+        text-decoration: underline;
+    }
+
+    /* Responsivo */
+    @media (max-width: 900px) {
+        .colunas {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 600px) {
+        .colunas {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Intranet da Escola</h1>
+        <h2>Você pode escolher um link abaixo para continuar a conhecer nossos trabalhos</h2>
+    </header>
+
+<div class="colunas">
+
+    <div class="coluna a">
+        <h3>Todos Tutoriais</h3>
+        <ul>
+            <li><a href="#">Visualg</a></li>
+            <li><a href="#">Python</a></li>
+            <li><a href="#">PHP</a></li>
+            <li><a href="#">HTML</a></li>
+            <li><a href="#">MySQL</a></li>
+        </ul>
+    </div>
+
+    <div class="coluna b">
+        <h3>Websites</h3>
+        <ul>
+            <li><a href="#">Fotos Alunos</a></li>
+            <li><a href="#">Laboratórios</a></li>
+        </ul>
+    </div>
+
+    <div class="coluna c">
+        <h3>Manutenção</h3>
+        <ul>
+            <li><a href="#">Switchs</a></li>
+            <li><a href="#">Redes</a></li>
+        </ul>
+    </div>
+
+    <div class="coluna d">
+        <h3>Serviços</h3>
+        <ul>
+            <li><a href="#">Portal aluno</a></li>
+            <li><a href="#">Suporte TI</a></li>
+        </ul>
+    </div>
+
+    <div class="coluna e">
+        <h3>Outros</h3>
+        <ul>
+            <li><a href="#">Projetos</a></li>
+            <li><a href="#">Eventos</a></li>
+        </ul>
+    </div>
+
+</div>
+
+    <footer>
+        <p>@ 2026 Industrial de Casa Branca</p>
+        <a href="index.html">Voltar para página inicial</a>
+    </footer>
+
+</div>
+
+</body>
+</html>
